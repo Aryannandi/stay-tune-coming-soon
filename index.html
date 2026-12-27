@@ -3,9 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Stay Tuned — Your Brand</title>
-  <meta name="description" content="This site is being rebuilt. Check back soon or get in touch by email." />
+  <title>Stay Tuned — Vasuki Agency</title>
+  <meta name="description" content="Vasuki Agency is getting ready. Check back soon." />
   <meta name="theme-color" content="#ffffff" />
+  <link rel="icon" href="data:," />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet" />
@@ -18,8 +19,6 @@
       --text: #141414;
       --muted: #595959;
       --rule: #d4d4d4;
-      --link: #0b4fa8;
-      --link-hover: #083a7d;
       --focus: #0b4fa8;
 
       /* Spacing scale */
@@ -81,7 +80,7 @@
       transform: translateY(-200%);
     }
 
-    .skip-link:focus { transform: none; }
+    .skip-link:focus-visible { transform: none; }
 
     .meta {
       display: flex;
@@ -116,29 +115,11 @@
       max-width: 56ch;
     }
 
-    .action { margin-bottom: 0; }
-
-    a {
-      color: var(--link);
-      text-decoration: underline;
-      text-underline-offset: var(--s-1);
-      transition: color 0.15s ease;
-    }
-
-    a:hover { color: var(--link-hover); }
-
-    .action a {
-      display: inline-flex;
-      align-items: center;
-      min-height: 44px;
-      padding-inline: var(--s-1);
-      margin-left: calc(var(--s-1) * -1);
-      font-weight: 600;
-    }
+    .skip-link:hover { background: var(--muted); }
 
     :focus-visible {
       outline: 2px solid var(--focus);
-      outline-offset: 3px;
+      outline-offset: var(--s-1);
     }
 
     @media (max-width: 480px) {
@@ -148,7 +129,6 @@
 
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
-      a { transition: none; }
     }
   </style>
 </head>
@@ -157,19 +137,17 @@
 
   <div class="page">
     <header class="meta meta-top">
-      <span><strong translate="no">Your Brand</strong></span>
+      <span><strong translate="no">Vasuki Agency</strong></span>
       <span>Status: In progress</span>
     </header>
 
     <main id="main">
       <h1>Stay Tuned.</h1>
-      <p>We're rebuilding this site. Check back soon. For questions in the meantime, email us directly.</p>
-      <p class="action"><a href="mailto:hello@example.com">Email Us</a></p>
+      <p>Vasuki Agency is getting ready. Check back soon.</p>
     </main>
 
     <footer class="meta meta-bottom">
-      <span>&copy; <span id="year"></span> Your Brand</span>
-      <span>hello@example.com</span>
+      <span>&copy; <span id="year"></span> Vasuki Agency</span>
     </footer>
   </div>
 
